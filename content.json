@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "brief": [
   {
    "t": "현황",
    "c": "t-pos",
-   "x": "2026년 12월 3일 코스피 지수는 전일 대비 169.41포인트(+3.17%) 상승한 5,518.27포인트로 마감하며 6거래일 연속 상승세를 기록했다. 코스닥 지수 역시 23.93포인트(+3.27%) 오른 756.13포인트로 장을 마쳐 각각 주요 지지선을 회복했다. 유가증권시장에서는 외국인과 기관이 각각 7,455억 원, 7,320억 원을 순매수하며 지수를 견인했고, 개인은 2조 4,111억 원을 순매도했다. 코스닥 시장에서도 외국인과 기관이 각각 2,125억 원, 1,576억 원의 순매수를 기록했다. 원/달러 환율은 주간거래 종가 기준 4.9원 하락한 1,321.3원을 기록하며 원화 강세 흐름을 나타냈다. 정보 정리이며 투자자문이 아니다."
+   "x": "2026년 12월 4일 장 시작 전 확인된 직전 거래일 코스피는 5,518.27포인트로 전일 대비 169.41포인트(+3.17%) 상승 마감했다. 코스닥도 756.13포인트로 23.93포인트(+3.27%) 오르며 750선을 안착했다. 유가증권시장에서 외국인과 기관은 각각 1조 1,501억원, 7,653억원 순매수한 반면, 개인은 2조 8,019억원 순매도했다. 원/달러 환율은 주간거래 종가 기준 1,321.3원으로 전일 대비 4.9원 하락했다. 코스피는 6거래일 연속 상승세를 기록하며 11월 4일 이후 약 한 달 만에 5,500선을 회복했다. 정보 정리이며 투자자문이 아니다."
   },
   {
    "t": "동인",
    "c": "t-pos",
-   "x": "첫째, 미국 하원을 통과한 에너지 인프라 인허가 개혁 법안(BAAJA)의 영향으로 송전선 및 전력망 확충 기대감이 커지면서 전력기기·중공업 관련주에 대규모 매수세가 유입되었다. 둘째, 11월 반도체 수출액이 630억 달러로 사상 최대를 기록했다는 소식이 전해져 간밤 미국 반도체주 약세 충격을 상쇄하고 삼성전자와 SK하이닉스 등 대형주 상승을 이끌었다. 셋째, 국내 예산안 처리로 인해 방산 및 인프라 관련 정책 기대감이 고조된 점도 증시 상방 압력으로 작용했다. 넷째, 외국인과 연기금 및 금융투자를 비롯한 기관의 동반 순매수가 유입되며 수급 여건이 크게 개선되었다. 다섯째, 과도했던 단기 낙폭을 만회하는 밸류에이션 정상화 흐름이 지수 전반의 반등을 뒷받침했다."
+   "x": "오늘 시장을 움직인 첫 번째 원인은 미국 하원을 통과한 BAAJA 에너지 인프라 법안으로 전력기기 및 인프라 수혜 기대감이 유입된 점이다. 두 번째 원인은 정부 예산안 내 지역화폐 예산 대폭 증액 소식과 반도체 수출 호조 및 외국인 순매수 유입이다."
   },
   {
    "t": "주의",
    "c": "t-neg",
-   "x": "지수 전반이 단기적으로 급등하면서 일부 차익실현 물량이 출회될 가능성과 향후 변동성 확대 리스크가 지속적으로 제기되고 있다. 여객운송, 화장품, 담배, 제약·바이오 일부 종목은 지수 상승세에도 불구하고 약세를 보이며 업종간 차별화 장세가 나타났다. 미국 증시에서 엔비디아 등 AI 하드웨어주가 하락하고 나스닥 지수가 조정을 받은 점은 글로벌 기술주 투자 심리에 부담을 줄 수 있다. 미 10년물 국채 금리가 약 5.08% 부근을 기록하는 등 높은 금리 수준이 유지되고 있어 매크로 환경을 지속적으로 점검해야 한다. 내수 및 일부 소비재 업종은 주가 회복이 지연되는 양상을 보여 수급 쏠림에 주의가 필요하다. 정보 정리이며 투자자문이 아니다."
+   "x": "코스피가 단기간에 6거래일 연속 상승하고 17% 이상 급등한 구간인 만큼 단기 차익실현 매물 출회 가능성에 유의해야 한다. 유가증권시장 내 오락/문화, 음식료/담배, 제약 업종은 상대적으로 약세를 보이며 지수 상승세에서 소외되었다. 미국 증시에서도 AI 기술 발전에 따른 보안 위협 우려 등으로 다우존스30 지수가 8거래일 만에 하락 마감하는 등 변동성이 존재한다. 특정 대형주 중심의 쏠림 현상과 단기 변동성 확대 가능성을 경계해야 한다. 정보 정리이며 투자자문이 아니다."
   }
  ],
  "scenarios": [
@@ -22,83 +22,83 @@
    "pl": "상승 시나리오",
    "h": "강세",
    "p": "p-bull",
-   "d": "반도체 수출 호조세가 지속되고 미국 연준의 금리 인하 기대감이 현실화될 경우 지수 추가 상승 탄력이 강화될 수 있다. 전력기기와 방산 등 정책 수혜 업종을 중심으로 외국인과 기관의 매수세가 유지되며 5,500선 안착이 공고해질 전망이다. 원/달러 환율의 하향 안정화 흐름이 외국인 수급에 우호적인 환경을 지속적으로 제공할 수 있다. 대형 반도체주와 인프라 관련 핵심 종목들의 실적 개선세가 지수 상단을 더 높이는 동력으로 작용한다."
+   "d": "미국의 초당적 AI 정책 기조 구체화 및 전력 인프라 병목 해소 기대가 지속 유입된다. 외국인과 기관의 강력한 순매수세가 유지되며 반도체 대형주 중심의 상승세가 확산된다. 원/달러 환율이 안정세를 보이고 외국인 자금이 추가로 유입된다. 코스피 5,500선 안착을 바탕으로 추가적인 지수 레벨 업이 시도된다."
   },
   {
    "pl": "중립 시나리오",
    "h": "기본",
    "p": "p-base",
-   "d": "단기 급등에 따른 피로감과 차익실현 매물이 출회되면서 코스피와 코스닥 지수가 현 수준 부근에서 박스권 등락을 보일 수 있다. 주도 업종과 소외 업종 간의 순환매 장세가 전개되며 지수 전체의 방향성보다는 개별 종목 장세가 이어질 전망이다. 미국 국채 금리 고공행진과 연준의 통화정책 경계감이 상호 작용하여 지수의 추가 상승을 제한하는 요인으로 작용한다. 투자자들은 다가오는 대형 경제 지표 발표와 연준 회의 결과를 확인하려는 관망세를 취할 가능성이 높다."
+   "d": "단기 급등에 따른 피로감과 차익실현 매물이 출회되면서 지수가 숨고르기 장세를 연출한다. 주도 업종과 소외 업종 간의 순환매 장세가 전개되며 지수 상단이 제한된다. 다가오는 12월 9일 연방준비제도(Fed) 기준금리 결정을 앞두고 경계 심리가 작용한다. 거래대금이 일부 줄어들며 박스권 등락 흐름이 나타난다."
   },
   {
    "pl": "조정 시나리오",
    "h": "약세",
    "p": "p-bear",
-   "d": "미국 기술주와 반도체 주가의 조정 압력이 국내 증시로 전파되어 지수가 단기 조정을 받을 수 있다. 외국인과 기관의 순매수 기조가 약화되고 개인의 매도 물량과 맞물려 수급 불균형이 발생할 위험이 존재한다. 고금리 장기화 우려가 재부각되거나 환율이 다시 반등할 경우 외국인 자금 이탈로 이어질 수 있다. 소외된 내수주와 부진한 업종의 침체가 길어지면서 시장 전반의 체감 지수가 악화될 수 있다."
+   "d": "단기간 가파른 상승에 따른 차익실현 압력이 거세지며 지수가 하락 전환한다. 미국 대형 기술주 약세 및 글로벌 보안 위협 우려가 국내 증시 투자심리에 부정적인 영향을 미친다. 외국인과 기관이 매도세로 전환하며 지수 하방 압력을 높인다. 오락/문화, 제약 등 부진했던 업종뿐만 아니라 주도주마저 동반 조정을 받는다."
   }
  ],
- "consensusTxt": "<b>합의:</b> 11월 반도체 수출 호조와 미국 에너지 인프라 법안 통과 등 실질적인 모멘텀이 지수 급등을 이끌었다는 점에 의견이 일치한다. <b>이견:</b> 단기 상승폭이 컸던 만큼 향후 차익실현 물량에 따른 변동성 확대 가능성과 소외 업종의 회복 지연에 대해 시각차가 존재한다.",
+ "consensusTxt": "<b>합의:</b> 반도체 대형주의 실적 가시성 제고와 전력 인프라 정책 모멘텀이 시장을 견인하고 있다. <b>이견:</b> 단기 급등에 따른 차익실현 매물 압력과 특정 대형주 쏠림 현상에 대한 경계감이 공존한다.",
  "monitor": [
   {
    "k": "코스피 지수",
-   "v": "5,518.27포인트를 기록하며 6거래일 연속 상승세를 나타냈다. 지난달 4일 이후 약 한 달 만에 5,500선을 탈환했다. 외국인과 기관의 동반 순매수가 지수 상승을 강력하게 견인했다."
+   "v": "직전 거래일 코스피는 5,518.27포인트로 3.17% 상승 마감했다. 6거래일 연속 상승하며 약 한 달 만에 5,500선을 회복했다. 단기 급등에 따른 피로감이 상존한다."
   },
   {
    "k": "코스닥 지수",
-   "v": "756.13포인트로 마감하며 3%대 상승률을 기록했다. 코스닥 시장 역시 750선 위에 안정적으로 안착했다. 외국인과 기관이 각각 순매수 우위를 보이며 투자 심리가 개선되었다."
+   "v": "코스닥 지수는 756.13포인트로 3.27% 상승하며 마감했다. 750선 위에 안정적으로 안착하는 모습을 보였다. 정부 예산안 관련 핀테크 및 지역화폐 관련 주가 강세를 보였다."
   },
   {
    "k": "수급",
-   "v": "유가증권시장에서 외국인과 기관이 각각 7,455억 원, 7,320억 원을 순매수했고 개인은 2조 4,111억 원을 순매도했다. 코스닥에서도 외국인(2,125억 원)과 기관(1,576억 원)이 순매수를 기록했다."
+   "v": "유가증권시장에서 외국인과 기관은 각각 1조 1,501억원, 7,653억원 순매수했다. 반면 개인은 2조 8,019억원 순매도하며 차익실현에 나섰다. 코스닥시장에서도 외국인과 기관이 순매수한 반면 개인은 순매도했다."
   },
   {
    "k": "원/달러 환율",
-   "v": "주간거래 종가 기준 1,321.3원으로 전일 대비 4.9원 하락하여 원화 강세를 기록했다. 환율 하락은 외국인 유입에 우호적인 환경을 조성했다."
+   "v": "원/달러 환율은 주간거래 종가 기준 1,321.3원으로 전일 대비 4.9원 하락했다. 반도체 수출 호조에 따른 네고 물량과 외국인 순매수 유입으로 장중 1,318.5원까지 내렸다. 이는 2년 2개월 만에 최저치다."
   },
   {
    "k": "금리·통화정책",
-   "v": "미국 10년물 국채 금리가 약 5.08% 부근에서 움직이고 있다. 시장은 차기 연준 회의에서의 금리 인하 가능성과 주요 고용·물가 지표를 주시하고 있다."
+   "v": "오는 12월 9일 미 연방준비제도(Fed)의 기준금리 결정을 앞두고 있다. 이를 앞두고 11월 미국 고용 지표 발표 등이 예정되어 있다. 미 국채 금리 수치는 본 리서치에서 확인 불가하다."
   },
   {
    "k": "반도체·주도업종",
-   "v": "11월 반도체 수출액 630억 달러 사상 최대 기록을 바탕으로 삼성전자(+2.81%)와 SK하이닉스(+3.56%)가 강세를 보였다. 전력기기, 방산, 기계장비 업종도 큰 폭으로 상승했다."
+   "v": "삼성전자(+2.81%), SK하이닉스(+3.56%) 등 반도체 대형주가 강세를 보였다. 기계/장비 업종은 LS ELECTRIC의 강세 등에 힘입어 7.02% 상승했다. 전력기기 및 인프라 관련 수혜가 부각되었다."
   },
   {
    "k": "글로벌 이벤트",
-   "v": "미국 에너지 인프라 인허가 개혁 법안(BAAJA)이 하원을 통과했다. 직전 미국 증시는 다우 지수가 상승했으나 나스닥과 S&P 500은 기술주 약세로 혼조 마감했다."
+   "v": "미국 하원에서 BAAJA 에너지 인프라 인허가 관련 법안이 통과되었다. 송전선 건설 및 전력망 구축 관련 규제 완화로 수혜 기대감이 유입되었다. 뉴욕증시는 다우지수가 하락했으나 나스닥과 S&P500은 상승했다."
   },
   {
    "k": "소외 업종",
-   "v": "여객운송, 화장품, 담배, 제약·바이오 일부 종목은 상대적으로 약세를 보였다. 지수 급등 속에서 내수 및 소비재 중심의 주가 회복이 지연되는 양상이다."
+   "v": "유가증권시장에서 오락/문화(-0.60%), 음식료/담배(-0.59%), 제약(-0.27%) 등이 소폭 하락했다. 지수 급등세 속에서 상대적으로 소외되거나 조정을 받았다."
   }
  ],
- "globalNote": "직전 미국 증시는 다우존스 지수가 51,257.32로 0.63% 상승하며 7거래일 연속 올랐으나, S&P 500과 나스닥 지수는 각각 0.04%, 0.45% 하락하여 혼조 마감했다. 엔비디아(-3.00%) 등 AI 하드웨어주와 필라델피아 반도체지수(-2.59%)가 약세를 보인 반면 헬스케어 및 금융주가 다우 지수 상승을 이끌었다. 미 10년물 국채 금리는 약 5.08% 부근을 기록하며 높은 수준을 유지하고 있다. 글로벌 시장에서는 미국 연준의 향후 금리 인하 가능성과 주요 경제 지표 발표를 주시하고 있다. 미국 하원을 통과한 에너지 인프라 인허가 개혁 법안(BAAJA)은 국내 전력기기와 중공업 주가에 직접적인 호재로 작용했다.",
+ "globalNote": "간밤 뉴욕증시에서 다우존스30 산업평균지수는 8거래일 만에 0.20% 하락 마감했다. 반면 S&P 500 지수와 나스닥 종합지수는 각각 0.06%, 0.34% 상승했다. 필라델피아 반도체지수는 3.90% 급등하며 반도체 업종의 강세를 뒷받침했다. 인공지능 기술 발전에 따른 보안 위협 우려로 대형 기술주와 금융주 일부는 약세를 보였다. 그러나 사이버 보안주와 AMD, 마이크론 등 반도체주가 강세를 보이며 지수 상승을 이끌었다. 오는 12월 9일 미 연방준비제도(Fed) 기준금리 결정을 앞두고 고용 지표 등 주요 일정이 대기하고 있다.",
  "aiRows": [
   {
    "ai": "사실 수집·출처",
    "role": "실시간 수집·출처",
-   "concl": "코스피는 5,518.27포인트로 3.17% 상승 마감했고 코스닥은 756.13포인트로 3.27% 올랐다. 유가증권시장에서 외국인은 7,455억 원, 기관은 7,320억 원을 순매수했고 개인은 2조 4,111억 원을 순매도했다. 원/달러 환율은 1,321.3원으로 4.9원 하락했다. 반도체 수출액이 11월 기준 630억 달러로 사상 최대를 기록했다. 미 10년물 국채 금리는 5.08% 부근을 나타냈다. 모든 수치는 공신력 있는 언론 보도 및 시장 리서치를 기반으로 집계되었다.",
+   "concl": "코스피는 5,518.27포인트로 3.17% 상승했고 코스닥은 756.13포인트로 3.27% 상승했다. 외국인은 코스피에서 1조 1,501억원, 기관은 7,653억원 순매수했다. 원/달러 환율은 1,321.3원으로 4.9원 하락 마감했다. 미국 하원의 BAAJA 법안 통과와 자본시장 대전환위원회 출범 소식이 전해졌다. 뉴욕증시에서는 필라델피아 반도체지수가 3.90% 급등했다. 모든 수치는 연합뉴스, 뉴스핌, 머니투데이 등 언론 보도에 기반한다.",
    "v": "v-con",
    "vt": "팩트"
   },
   {
    "ai": "심층 추론",
    "role": "심층 추론(중립)",
-   "concl": "이번 상승은 단순한 기술적 반등을 넘어 11월 반도체 수출 호조와 미국 BAAJA 법안 통과 등 펀더멘털과 정책 모멘텀이 결합된 결과다. 외국인과 기관의 동반 순매수는 국내 증시의 수급 체질이 개선되고 있음을 보여준다. 다만 미국 기술주가 조정을 받고 국채 금리가 높은 수준을 유지하는 등 대외 변수도 상존한다. 업종별 쏠림 현상이 나타난 만큼 향후 실적 가시성이 높은 주도주 중심의 대응이 유리하다. 단기 과열 부담을 완화하기 위한 건전한 순환매 여부를 지속적으로 살펴야 한다.",
+   "concl": "반도체 대형주의 실적 가시성 제고와 전력 인프라 정책 모멘텀이 국내 증시의 상승세를 주도하고 있다. 외국인 투자자의 대규모 순매수 유입이 원/달러 환율 하락을 유도하며 환율 안정화에 기여했다. 미국 AI 정책 기조와 인프라 병목 해소 기대감이 관련 주식의 밸류에이션을 지지하고 있다. 다만 단기 급등에 따른 차익실현 압력과 업종별 차별화 장세가 나타나고 있다. 향후 연준의 금리 결정과 고용 지표 결과에 따라 시장 방향성이 결정될 것이다. 투자자들은 펀더멘털과 수급 동향을 면밀히 점검할 필요가 있다.",
    "v": "v-dif",
    "vt": "중립"
   },
   {
    "ai": "반대 근거 점검",
    "role": "종합(경계)",
-   "concl": "코스피가 6거래일 연속 상승하며 5,500선을 탈환했으나 단기 급등에 따른 피로감이 누적되었다. 차익실현 매물 출회 가능성과 함께 일부 소외 내수주의 부진이 지속되고 있어 주의가 필요하다. 미국 증시 내 AI 하드웨어주 약세와 고금리 환경은 언제든 국내 시장의 변동성을 키울 수 있는 요인이다. 섣부른 추격 매수보다는 리스크 관리를 병행하는 보수적 접근이 권장된다. 정보 정리이며 투자자문이 아니다.",
+   "concl": "지수가 6거래일 연속 상승하며 단기간에 가파르게 올랐기 때문에 차익실현 매물 출회 위험이 높다. 오락/문화, 음식료/담배, 제약 등 일부 업종은 지수 상승에서 소외되며 조정을 받았다. 미국 증시에서도 보안 위협 우려로 다우지수가 하락하는 등 대외 변동성이 존재한다. 특정 대형주 중심의 쏠림 현상이 심화될 경우 수급 왜곡 우려가 제기될 수 있다. 투자 판단 시 단기 과열에 따른 변동성 확대 가능성을 철저히 경계해야 한다. 본 콘텐츠는 정보 정리 목적이며 구체적인 매매를 권유하지 않는다.",
    "v": "v-dif",
    "vt": "경계"
   },
   {
    "ai": "교차 확인",
    "role": "교차검증",
-   "concl": "코스피 종가(5,518.27)와 등락률(+3.17%), 코스닥 종가(756.13)는 연합뉴스 등 주요 매체 보도와 일치한다. 외국인 순매수 금액은 집계 매체별로 7,432억~7,467억 원 범위가 존재하나 대표 수치인 7,455억 원을 기준으로 반영했다. 기관 순매수(7,320억 원)와 개인 순매도(2조 4,111억 원) 역시 공식 데이터와 부합한다. 원/달러 환율(1,321.3원) 및 미국 지수 데이터도 복수의 기사로 검증되었다. 개인의 코스닥 순매도 등 일부 세부 수치가 기사별로 확인 불가한 항목은 리서치 기준에 따라 명시하였다.",
+   "concl": "제공된 리서치의 코스피 종가(5,518.27)와 등락률(+3.17%)은 연합뉴스 출처와 일치한다. 수급 데이터인 외국인(1조 1,501억원) 및 기관(7,653억원) 순매수 금액은 뉴스핌 출처와 부합한다. 원/달러 환율(1,321.3원) 및 하락 폭(4.9원)은 머니투데이 출처와 정확히 일치한다. 뉴욕증시 지수 변동 및 필라델피아 반도체지수(+3.90%) 역시 복수 언론 보도 내용과 부합한다. 미 국채 금리 등 리서치 내에서 '확인 불가'로 명시된 항목은 임의로 추정하지 않았다. 전체 수치와 출처의 신뢰성은 확보된 상태다.",
    "v": "v-solo",
    "vt": "검증"
   }
@@ -110,19 +110,19 @@
    "name": "삼성전자",
    "sector": "반도체",
    "light": "g",
-   "score": 88,
+   "score": 85,
    "tone": "낙관",
    "conf": "상",
    "ai": "4/4",
-   "sum": "11월 반도체 수출액이 630억 달러로 사상 최대를 기록했다는 소식이 전해지며 주가 상승을 이끌었다. 코스피 지수가 5,500선을 탈환하는 과정에서 대형 반도체주로서 강력한 수급 유입이 나타났다. 외국인과 기관의 동반 매수세가 집중되며 밸류에이션 정상화 흐름에 동참했다. 간밤 미국 반도체주 약세의 충격을 수출 호조 모멘텀으로 성공적으로 방어했다. 향후 반도체 업황 개선 기대감이 지속될 수 있는 대표 종목이다.",
+   "sum": "직전 거래일 삼성전자는 2.81% 상승한 20만 1,000원에 마감했다. 미국 초당적 AI 정책 기조 구체화 및 전력 인프라 병목 해소 기대가 실적 가시성을 높였다. 외국인과 기관의 강력한 순매수세가 유입되며 유가증권시장 상승을 주도했다. 반도체 수출 호조가 달러 공급으로 이어져 환율 안정에도 기여했다. 단기 급등에 따른 차익실현 매물 압력에는 유의해야 한다.",
    "pts": [
-    "11월 반도체 수출 630억 달러 사상 최대",
-    "외국인 및 기관의 강력한 수급 유입"
+    "반도체 대형주 실적 가시성 제고",
+    "외국인 및 기관의 강한 순매수 유입"
    ],
-   "risk": "단기 급등에 따른 차익실현 물량 출회 가능성",
-   "out": "분할 매수 및 보유 관점 유지",
-   "src": "뉴스핌",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB48gARj5FoXDRXsZmIiwNTZGwCH2wR1pQnhCK8NEIMPT2uIqRxM6pD9wjLrShI6sl0FkyurcuAnj9Ct264LfEfyJyuZQ7lsEM95Q9tB3-VL4H6fkiRMNeQBe6BcbTlf-bTdCllDU="
+   "risk": "단기간 가파른 상승에 따른 차익실현 매물 출회 가능성",
+   "out": "추세 추종 및 눌림목 분할 매수 관점 유지",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwEnxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "buy",
@@ -130,79 +130,79 @@
    "name": "SK하이닉스",
    "sector": "반도체",
    "light": "g",
-   "score": 87,
+   "score": 88,
    "tone": "낙관",
    "conf": "상",
    "ai": "4/4",
-   "sum": "반도체 수출 호조세와 맞물려 양호한 주가 상승 흐름을 기록했다. 시장 전반의 밸류에이션 정상화 흐름 속에서 대형 반도체 종목으로 매수세가 유입되었다. 외국인과 기관의 우호적인 수급 여건이 주가를 뒷받침했다. 글로벌 반도체 시장의 변동성 속에서도 견조한 실적 기대감이 부각되었다. 지수 상승을 주도하는 핵심 축으로서 역할을 다했다.",
+   "sum": "직전 거래일 SK하이닉스는 3.56% 상승한 133만 7,000원으로 강세를 보였다. 미국 필라델피아 반도체지수의 3.90% 급등 등 우호적 글로벌 환경이 조성되었다. AI 기술 발전과 전력 인프라 병목 해소 기대가 반도체 업종 전반에 호재로 작용했다. 외국인 투자자 중심의 대규모 순매수 유입이 주가 상승을 뒷받침했다. 단기 급등에 따른 변동성 확대에 유의하며 대응해야 한다.",
    "pts": [
-    "반도체 수출 실적 호조의 직접적 수혜",
-    "외인·기관 중심의 안정적 수급"
+    "필라델피아 반도체지수 급등 등 글로벌 호재",
+    "외국인 매수세 유입에 따른 수급 개선"
    ],
-   "risk": "글로벌 기술주 변동성에 따른 단기 조정",
-   "out": "추세 추종 및 보유 관점",
-   "src": "뉴스핌",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB48gARj5FoXDRXsZmIiwNTZGwCH2wR1pQnhCK8NEIMPT2uIqRxM6pD9wjLrShI6sl0FkyurcuAnj9Ct264LfEfyJyuZQ7lsEM95Q9tB3-VL4H6fkiRMNeQBe6BcbTlf-bTdCllDU="
-  },
-  {
-   "g": "buy",
-   "code": "012450",
-   "name": "한화에어로스페이스",
-   "sector": "방산",
-   "light": "g",
-   "score": 85,
-   "tone": "낙관",
-   "conf": "상",
-   "ai": "4/4",
-   "sum": "국내 예산안 처리 및 방산 정책 기대감이 고조되며 큰 폭의 상승세를 기록했다. 항공기제작및방위산업 업종의 KRX 지수가 강세를 보인 가운데 대표 종목으로 부각되었다. 기관과 외국인의 매수세가 유입되며 상승 폭을 확대했다. 정책적 모멘텀이 실적 가시성과 맞물려 긍정적인 평가를 받았다. 방산 섹터 내 주도주로서의 입지를 공고히 했다.",
-   "pts": [
-    "국내 예산안 통과에 따른 방산 정책 모멘텀",
-    "방위산업 업종 전반의 강세 주도"
-   ],
-   "risk": "단기 상승폭 확대에 따른 변동성",
-   "out": "비중 확대 및 보유",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
+   "risk": "단기 급등에 따른 변동성 확대 우려",
+   "out": "견조한 모멘텀을 활용한 보유 및 분할 접근",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwEnxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "buy",
    "code": "034020",
    "name": "두산에너빌리티",
-   "sector": "원전",
-   "light": "g",
-   "score": 86,
-   "tone": "낙관",
-   "conf": "상",
-   "ai": "4/4",
-   "sum": "미국 에너지 인프라 인허가 개혁 법안(BAAJA) 하원 통과 소식에 힘입어 전력 인프라 및 중공업 관련주로 대규모 매수세가 유입되었다. 발전및송배전 업종 강세와 함께 두드러진 주가 상승률을 기록했다. 전력망 확충 기대감이 실질적인 수혜로 작용할 것이라는 분석이 제기되었다. 외국인과 기관의 수급이 집중되며 상승 흐름을 주도했다. 정책 수혜의 중심에 있는 대표 종목이다.",
-   "pts": [
-    "미국 BAAJA 법안 통과에 따른 전력 인프라 수혜",
-    "발전 및 송배전 업종의 강한 상승세"
-   ],
-   "risk": "단기 급등에 따른 숨 고르기 가능성",
-   "out": "추세 보유 관점",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
-  },
-  {
-   "g": "buy",
-   "code": "005380",
-   "name": "현대차",
-   "sector": "자동차",
+   "sector": "전력기기",
    "light": "g",
    "score": 82,
    "tone": "낙관",
+   "conf": "상",
+   "ai": "4/4",
+   "sum": "두산에너빌리티는 직전 거래일 12.32% 급등한 5만 4,700원에 거래를 마쳤다. 미국 하원에서 BAAJA 에너지 인프라 법안이 통과된 점이 직접적인 호재로 작용했다. 송전선 건설 및 전력망 구축 관련 규제 완화로 전력기기 수혜 기대감이 유입되었다. 기계/장비 업종 전반의 강세를 이끌며 시장의 주목을 받았다. 정책 모멘텀이 유효하나 단기 과열 여부를 점검해야 한다.",
+   "pts": [
+    "미국 BAAJA 법안 통과에 따른 전력기기 수혜",
+    "기계/장비 업종 내 뛰어난 주가 탄력성"
+   ],
+   "risk": "단기 급등에 따른 가격 부담 및 차익실현 가능성",
+   "out": "모멘텀 지속 여부 확인 후 대응",
+   "src": "KB증권",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWv9Fv0k4TPRgsD2mvAcM20SybU36OzwCvh7oJNQw9mOZWCYg6vMSjlbuL6o-fm0NzRlPj9REMWIE_LW-8Yrmt0y5dWSt0wzA0jpfkbxzW1s5iarMH6nwiHsrWwwWJvJRPoIW256w3VFaXE5pnzjIXfLA"
+  },
+  {
+   "g": "buy",
+   "code": "064350",
+   "name": "현대로템",
+   "sector": "방산",
+   "light": "g",
+   "score": 80,
+   "tone": "낙관",
    "conf": "중",
    "ai": "4/4",
-   "sum": "코스피 지수 전반의 3%대 급등세와 밸류에이션 정상화 흐름에 발맞추어 상승 마감했다. 외국인과 기관의 시장 전반 순매수 기조 속에서 대형 완성차로서 안정적인 흐름을 보였다. 원/달러 환율 하락에도 불구하고 견조한 매수세를 유지했다. 지수 상승 동력과 함께 동반 상승하며 투자 심리가 개선되었다. 업종 내 대표 우량주로서 매력이 부각되었다.",
+   "sum": "현대로템은 직전 거래일 10.54% 급등하며 7만 5,500원에 마감했다. 기계/장비 및 중공업 업종 전반에 온기가 퍼지며 강한 상승세를 나타냈다. 시장 전반의 위험선호 심리 회복과 외국인·기관의 매수세가 긍정적으로 작용했다. 코스피 5,500선 회복 국면에서 주도 업종과 함께 탄력적인 모습을 보였다. 단기 과열 구간이므로 변동성에 대비한 리스크 관리가 필요하다.",
    "pts": [
-    "시장 전반의 밸류에이션 정상화 동참",
-    "외인·기관의 우호적 수급 유입"
+    "기계/장비 업종 강세와 동반 상승",
+    "우수한 주가 탄력성과 매수세 유입"
    ],
-   "risk": "환율 하락에 따른 수출 채산성 영향",
-   "out": "분할 매수 관점",
-   "src": "머니투데이",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi9GBGulInUwWltf1DP22tc4SaC1OcRO4VB_4f9lapXoGk68vh0BJazb7qKgOElq29lRMOb9hgH7x2Qt2XMvbQIdKGBuU5YT4jZ6GlqAKtSTWTspfkkDvMCSvPzQyx2s8rE7KMXQYtPL1hu6mnsnI="
+   "risk": "단기 급등에 따른 변동성 증대",
+   "out": "추세 유지 여부를 모니터링하며 보유",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwEnxbLekSl5cOdTc_YK9KA"
+  },
+  {
+   "g": "buy",
+   "code": "028260",
+   "name": "삼성물산",
+   "sector": "건설",
+   "light": "g",
+   "score": 77,
+   "tone": "낙관",
+   "conf": "중",
+   "ai": "4/4",
+   "sum": "삼성물산은 직전 거래일 4.66% 상승한 30만 3,000원에 거래를 마쳤다. 건설 업종이 6.31% 상승하는 등 시장에서 우수한 성과를 기록한 점이 호재였다. 자본시장 대전환위원회 출범 등 국내 증시 체질 개선 기대감이 긍정적 영향을 미쳤다. 대형 우량주로 외국인과 기관의 수급 유입이 원활했다. 지수 급등에 따른 단기 차익실현 매물 압력에는 유의해야 한다.",
+   "pts": [
+    "건설 업종 전반의 강세 흐름 동참",
+    "자본시장 대전환위원회 출범에 따른 체질 개선 기대"
+   ],
+   "risk": "단기 지수 급등에 따른 동반 조정 위험",
+   "out": "안정적 우량주 관점에서 분할 접근",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwEnxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "buy",
@@ -210,19 +210,39 @@
    "name": "KB금융",
    "sector": "금융",
    "light": "g",
-   "score": 81,
+   "score": 75,
    "tone": "중립",
    "conf": "중",
    "ai": "4/4",
-   "sum": "금융주 전반의 안정적인 흐름과 함께 상승세로 장을 마감했다. 기관과 외국인의 순매수 기조가 유입되며 수급 여건이 개선되었다. 미국 증시에서 금융주가 강세를 보인 점도 긍정적인 심리적 영향을 미쳤다. 지수 5,500선 탈환 과정에서 저평가 매력이 부각되었다. 대형 금융지주로서 안정적인 주가 방어력을 증명했다.",
+   "sum": "KB금융은 직전 거래일 1.48% 상승한 15만 500원에 마감했다. 코스피 5,500선 회복과 함께 대형 금융주로서 안정적인 흐름을 유지했다. 자본시장 대전환위원회 출범에 따른 자본시장 활성화 기대감이 우호적으로 작용했다. 외국인과 기관의 유가증권시장 순매수 기조 속에서 견조한 수급을 보였다. 단기 급등 업종에 비해 상승 폭은 상대적으로 제한적이었다.",
    "pts": [
-    "금융주 전반의 양호한 수급",
-    "지수 5,500선 탈환에 따른 동반 상승"
+    "자본시장 활성화 정책 기대감",
+    "대형 금융주의 안정적인 수급 유지"
    ],
-   "risk": "금리 환경 변화에 따른 변동성",
-   "out": "보유 및 안정적 접근",
-   "src": "머니투데이",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi9GBGulInUwWltf1DP22tc4SaC1OcRO4VB_4f9lapXoGk68vh0BJazb7qKgOElq29lRMOb9hgH7x2Qt2XMvbQIdKGBuU5YT4jZ6GlqAKtSTWspfkkDvMCSvPzQyx2s8rE7KMXQYtPL1hu6mnsnI="
+   "risk": "타 주도 업종 대비 상대적으로 낮은 상승 탄력",
+   "out": "중립적 관점에서 분할 보유",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwEnxbLekSl5cOdTc_YK9KA"
+  },
+  {
+   "g": "buy",
+   "code": "005380",
+   "name": "현대차",
+   "sector": "자동차",
+   "light": "g",
+   "score": 76,
+   "tone": "낙관",
+   "conf": "중",
+   "ai": "4/4",
+   "sum": "현대차는 직전 거래일 2.38% 상승한 28만 원에 거래를 마쳤다. 원/달러 환율이 1,321.3원으로 하락했으나 수출 호조 및 외국인 매수세가 지지를 형성했다. 코스피 6거래일 연속 상승 흐름과 발맞추어 대형주 매수 유입이 나타났다. 자본시장 대전환위원회 출범 등 증시 전반의 긍정적 분위기가 반영되었다. 단기 차익실현 매물 출회 가능성에 대한 주의가 필요하다.",
+   "pts": [
+    "코스피 상승세와 연동된 대형주 매수 유입",
+    "외국인 순매수 기조의 수혜"
+   ],
+   "risk": "환율 하락에 따른 수출 기업 마진 우려",
+   "out": "추세 추종 중심의 신중한 접근",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwEnxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "buy",
@@ -230,79 +250,59 @@
    "name": "LG에너지솔루션",
    "sector": "2차전지",
    "light": "g",
-   "score": 80,
+   "score": 74,
    "tone": "중립",
    "conf": "중",
    "ai": "4/4",
-   "sum": "코스피 대형주 전반의 강세 분위기에 편승하여 상승 마감했다. 외국인과 기관의 순매수 유입이 2차전지 대형주 전반에 긍정적으로 작용했다. 시장의 낙폭 만회 및 밸류에이션 정상화 흐름에 동참했다. 업종 내 투자 심리가 점진적으로 개선되는 양상을 보였다. 지수 상승 추세에 발맞춘 안정적인 흐름을 나타냈다.",
+   "sum": "LG에너지솔루션은 직전 거래일 2.19% 상승한 32만 6,500원에 마감했다. 코스피 지수가 3% 넘게 급등하는 과정에서 시가총액 상위 종목으로서 동반 상승했다. 외국인과 기관의 유가증권시장 순매수 유입이 주가 하방을 지지했다. 다만 반도체나 전력기기 등 타 주도 업종에 비해 모멘텀이 강하지는 않았다. 단기 변동성에 유의하며 대응해야 한다.",
    "pts": [
-    "대형주 중심의 수급 개선 효과",
-    "지수 급등에 따른 동반 상승세"
+    "코스피 대형주 전반의 상승 흐름 동참",
+    "외국인 및 기관의 순매수 수급 유입"
    ],
-   "risk": "단기 급등에 따른 차익실현 압력",
-   "out": "보유 관점 유지",
-   "src": "머니투데이",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi9GBGulInUwWltf1DP22tc4SaC1OcRO4VB_4f9lapXoGk68vh0BJazb7qKgOElq29lRMOb9hgH7x2Qt2XMvbQIdKGBuU5YT4jZ6GlqAKtSTWTspfkkDvMCSvPzQyx2s8rE7KMXQYtPL1hu6mnsnI="
+   "risk": "주도 업종 대비 상대적 모멘텀 열위",
+   "out": "박스권 대응 및 분할 관점 유지",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwEnxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "buy",
-   "code": "035720",
-   "name": "카카오",
+   "code": "017670",
+   "name": "SK텔레콤",
+   "sector": "통신",
+   "light": "g",
+   "score": 73,
+   "tone": "중립",
+   "conf": "중",
+   "ai": "4/4",
+   "sum": "SK텔레콤은 직전 거래일 2.60% 상승한 7만 1,100원에 거래를 마쳤다. 코스피 지수가 5,500선을 회복하는 강세장 속에서 방어주 성격과 함께 동반 상승했다. 외국인과 기관의 유가증권시장 순매수세가 대형주 전반에 긍정적으로 작용했다. 통신 업종 특유의 안정성이 부각되며 완만한 우상향 흐름을 보였다. 급등장 속에서 상대적으로 탄력은 낮을 수 있다.",
+   "pts": [
+    "증시 강세에 따른 대형주 동반 상승",
+    "방어적 성격을 갖춘 안정적 수급"
+   ],
+   "risk": "급등장 속 상대적으로 낮은 가격 탄력성",
+   "out": "안정성 위주의 분할 보유 관점",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
+  },
+  {
+   "g": "buy",
+   "code": "035420",
+   "name": "NAVER",
    "sector": "인터넷",
-   "light": "y",
+   "light": "g",
    "score": 75,
    "tone": "중립",
    "conf": "중",
    "ai": "4/4",
-   "sum": "시장 전반의 3%대 강세에 힘입어 완만한 상승세를 기록했다. 성장주 전반의 수급 개선 흐름에 일부 동참하는 모습을 보였다. 다만 주도 업종인 반도체나 전력기기에 비해 상승 폭은 제한적이었다. 인터넷 및 플랫폼 섹터에 대한 신중한 접근이 요구되는 국면이다. 지수 5,500선 탈환 속에서 키맞추기 장세의 성격을 띠었다.",
+   "sum": "NAVER는 직전 거래일 2.05% 상승한 16만 9,600원에 마감했다. 미국 기술주 혼조세 속에서도 국내 증시의 강한 상승 흐름과 외국인 순매수에 힘입어 올랐다. 자본시장 대전환위원회 출범 등 정책적 기대감이 투자심리에 우호적으로 작용했다. 대형 인터넷 플랫폼 기업으로서 외국인과 기관의 수급이 유입됐다. 단기 급등에 따른 차익실현 압력에 주의해야 한다.",
    "pts": [
-    "증시 전반의 강세에 따른 동반 반등",
-    "성장주 수급의 점진적 개선"
+    "코스피 대형주 상승세와 연동된 매수세",
+    "자본시장 활성화 정책 기대감 유입"
    ],
-   "risk": "주도 업종 대비 상대적 모멘텀 부족",
-   "out": "중립 및 관망",
-   "src": "머니투데이",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi9GBGulInUwWltf1DP22tc4SaC1OcRO4VB_4f9lapXoGk68vh0BJazb7qKgOElq29lRMOb9hgH7x2Qt2XMvbQIdKGBuU5YT4jZ6GlqAKtSTWTspfkkDvMCSvPzQyx2s8rE7KMXQYtPL1hu6mnsnI="
-  },
-  {
-   "g": "buy",
-   "code": "454910",
-   "name": "두산로보틱스",
-   "sector": "로봇",
-   "light": "g",
-   "score": 83,
-   "tone": "낙관",
-   "conf": "중",
-   "ai": "4/4",
-   "sum": "성장 모멘텀이 부각되는 로봇 섹터에서 양호한 상승세를 기록했다. 코스닥 및 코스피 성향장세 속에서 매수세가 유입되었다. 시장의 리스크 온 분위기에 발맞추어 주가 반등에 성공했다. 정책 및 인프라 관련 기대감이 여타 성장 테마로 확산되는 양상을 보였다. 탄탄한 거래대금을 동반하며 상승 마감했다.",
-   "pts": [
-    "성장 테마 중심의 매수세 유입",
-    "시장 위험선호 심리 확산"
-   ],
-   "risk": "성장주 전반의 높은 변동성",
-   "out": "보유 및 단기 대응",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
-  },
-  {
-   "g": "buy",
-   "code": "005490",
-   "name": "POSCO홀딩스",
-   "sector": "철강",
-   "light": "g",
-   "score": 82,
-   "tone": "낙관",
-   "conf": "중",
-   "ai": "4/4",
-   "sum": "소재 및 인프라 연관 대형주로서 견조한 상승세를 시현했다. 외국인과 기관의 순매수가 유입되며 철강 및 소재 섹터의 반등을 이끌었다. 코스피 5,500선 탈환 과정에서 저가 매수세가 유입되었다. 경기 민감 대형주로서 밸류에이션 정상화 흐름에 동참했다. 인프라 법안 통과 등 정책 호재의 간접적 수혜를 받았다.",
-   "pts": [
-    "소재 업종으로의 매수세 유입",
-    "지수 급등에 따른 밸류에이션 정상화"
-   ],
-   "risk": "철강 전방 수요 회복 속도 불확실성",
-   "out": "분할 매수 관점",
-   "src": "머니투데이",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi9GBGulInUwWltf1DP22tc4SaC1OcRO4VB_4f9lapXoGk68vh0BJazb7qKgOElq29lRMOb9hgH7x2Qt2XMvbQIdKGBuU5YT4jZ6GlqAKtSTWTspfkkDvMCSvPzQyx2s8rE7KMXQYtPL1hu6mnsnI="
+   "risk": "미국 대형 기술주 변동성에 따른 영향",
+   "out": "중립적 관점에서 분할 접근",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "avoid",
@@ -310,119 +310,39 @@
    "name": "셀트리온",
    "sector": "바이오",
    "light": "y",
-   "score": 52,
+   "score": 48,
    "tone": "신중",
    "conf": "중",
    "ai": "4/4",
-   "sum": "코스피와 코스닥 지수가 3% 이상 급등하는 강세장 속에서도 하락세를 기록하며 소외되었다. 제약·바이오 일부 종목의 약세 흐름에 동참하며 주가가 조정을 받았다. 시장의 수급이 반도체, 전력기기, 방산 등 주도 업종으로 쏠리면서 자금 이탈이 발생했다. 지수 전반의 랠리에서 역행하는 모습을 보였다. 바이오 섹터 전반의 모멘텀 회복을 대기해야 하는 국면이다.",
+   "sum": "셀트리온은 직전 거래일 1.57% 하락한 21만 9,000원에 거래를 마쳤다. 유가증권시장에서 제약 업종이 0.27% 소폭 하락하는 등 지수 급등세에서 소외되었다. 코스피가 3% 넘게 급등했음에도 불구하고 바이오·제약주는 약세 흐름을 보였다. 수급이 반도체와 전력기기 등 주도 업종으로 집중되면서 소외된 결과다. 단기 추세 반전 여부를 신중히 확인해야 한다.",
    "pts": [
-    "지수 급등장 속에서 나홀로 하락세 기록",
-    "주도 업종으로의 수급 쏠림에 따른 소외"
+    "제약 업종 소외 및 주가 하락",
+    "주도주로의 수급 쏠림 현상 발생"
    ],
-   "risk": "바이오 업종 투자 심리 위축",
-   "out": "보류 및 관망",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
-  },
-  {
-   "g": "avoid",
-   "code": "090430",
-   "name": "아모레퍼시픽",
-   "sector": "필수소비",
-   "light": "r",
-   "score": 45,
-   "tone": "부정",
-   "conf": "상",
-   "ai": "4/4",
-   "sum": "화장품 및 내수 소비주 약세 흐름의 직격탄을 맞아 하락 마감했다. 지수 전반의 강한 상승 랠리 속에서도 소외되며 주가 회복이 지연되는 양상을 보였다. 기관과 외국인의 매수세가 인프라 및 반도체로 집중되면서 수급 공백이 발생했다. 내수 소비 회복 지연 우려가 주가에 부정적인 영향을 미쳤다. 단기적인 모멘텀 부재가 지속되고 있다.",
-   "pts": [
-    "화장품 및 내수 소비주 부진 지속",
-    "지수 급등세와 대조되는 소외 흐름"
-   ],
-   "risk": "내수 소비 회복 지연 및 수급 이탈",
-   "out": "비중 축소 또는 관망",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
-  },
-  {
-   "g": "avoid",
-   "code": "259960",
-   "name": "크래프톤",
-   "sector": "인터넷",
-   "light": "r",
-   "score": 42,
-   "tone": "부정",
-   "conf": "상",
-   "ai": "4/4",
-   "sum": "시장 전체의 3%대 급등 랠리에도 불구하고 2% 넘게 하락하며 부진한 흐름을 나타냈다. 게임 및 엔터테인먼트 등 일부 성장 소외 업종에 대한 매물 출회가 이어졌다. 기관과 외국인의 수급이 주도주로 집중되면서 상대적 박탈감이 심화되었다. 단기 차익실현 물량이 출회되며 주가가 하방 압력을 받았다. 투자 심리의 회복에 다소 시간이 소요될 전망이다.",
-   "pts": [
-    "지수 급등장 속 역행 하락",
-    "게임·엔터 업종 전반의 약세"
-   ],
-   "risk": "성장 소외주에 대한 지속적 매물 출회",
-   "out": "비중 축소",
-   "src": "매일경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7cvAOAveYgZH72cYrGo9vR_NleNW2Rk8gD--xoOdLVLlqsVXC7ttQo3mS8EOFuDuURA-uBKwRInakX5Dvq4tMdNPAVCaDjRzoE_YMO5oQxEockT7XBoNUcRQYnlcR"
+   "risk": "제약·바이오 업종 전반의 모멘텀 부재",
+   "out": "수급 개선 확인 전까지 신중한 접근",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "avoid",
    "code": "352820",
    "name": "하이브",
-   "sector": "인터넷",
+   "sector": "엔터",
    "light": "y",
-   "score": 48,
+   "score": 45,
    "tone": "신중",
    "conf": "중",
    "ai": "4/4",
-   "sum": "엔터테인먼트 및 오락·문화 업종의 약세 흐름을 벗어나지 못하고 하락 마감했다. 코스피 지수의 대폭 상승과 무관하게 개별 종목 차원의 매도 우위가 나타났다. 수급이 반도체, 전력기기 등 정책 수혜주로 빠르게 이동하면서 소외되었다. 단기 모멘텀이 부족한 상태에서 변동성에 노출되었다. 보수적인 접근이 필요한 종목이다.",
+   "sum": "하이브는 직전 거래일 1.67% 하락한 18만 2,000원에 마감했다. 유가증권시장에서 오락/문화 업종이 0.60% 하락하며 약세를 기록한 것과 맥을 같이 한다. 코스피가 5,500선을 회복하는 대세 상승장 속에서도 엔터주는 조정을 받았다. 수급이 반도체, 전력기기, 건설 등 실적·정책 모멘텀 주식으로 이동했다. 당분간 보수적인 관점이 요구된다.",
    "pts": [
-    "오락·문화 업종 약세 흐름 연동",
-    "주도주 랠리 속 수급 소외"
+    "오락/문화 업종 약세 및 주가 하락",
+    "강세장 속 개별 업종 소외 현상"
    ],
-   "risk": "엔터 업종 전반의 투자 심리 부진",
-   "out": "관망 및 비중 축소",
-   "src": "매일경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7cvAOAveYgZH72cYrGo9vR_NleNW2Rk8gD--xoOdLVLlqsVXC7ttQo3mS8EOFuDuURA-uBKwRInakX5Dvq4tMdNPAVCaDjRzoE_YMo5oQxEockT7XBoNUcRQYnlcR"
-  },
-  {
-   "g": "avoid",
-   "code": "033780",
-   "name": "KT&G",
-   "sector": "필수소비",
-   "light": "y",
-   "score": 50,
-   "tone": "신중",
-   "conf": "중",
-   "ai": "4/4",
-   "sum": "담배 및 음식료 업종의 약세에 따라 소폭 하락하며 장을 마쳤다. 지수 전반의 강한 상승세 속에서 방어주 성격의 종목들이 오히려 소외되는 양상을 보였다. 기관과 외국인의 매수세가 대형 성장주와 정책 수혜주로 쏠리면서 주가 정체가 발생했다. 단기 상승 모멘텀이 부재하여 투자 매력이 감소했다. 지수 랠리 국면에서 상대적 부진을 면치 못했다.",
-   "pts": [
-    "담배 및 필수소비재 업종 약세",
-    "지수 급등 랠리 속 방어주 소외"
-   ],
-   "risk": "성장장세 속 방어주 매력 저하",
-   "out": "중립 관망",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
-  },
-  {
-   "g": "avoid",
-   "code": "011200",
-   "name": "HMM",
-   "sector": "유틸리티",
-   "light": "y",
-   "score": 53,
-   "tone": "신중",
-   "conf": "중",
-   "ai": "4/4",
-   "sum": "여객운송 및 해운·물류 관련 업종의 약세 분위기에 연동되어 소폭 하락 마감했다. 시장 전체가 3% 넘게 급등했음에도 운송 부문은 상대적으로 부진한 흐름을 보였다. 수급이 전력기기와 방산 등 인프라 섹터로 집중되면서 자금이 유출되었다. 단기적인 해운 업황에 대한 경계감이 작용했다. 지수 랠리 참여도가 낮아 주의가 필요하다.",
-   "pts": [
-    "운송 및 물류 업종 전반의 부진",
-    "강세장 속 자금 유출 및 소외"
-   ],
-   "risk": "해운 업황 불확실성 지속",
-   "out": "관망 유지",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
+   "risk": "엔터 업종 투자심리 위축 및 수급 이탈",
+   "out": "추가 하락 리스크 관리 및 보수적 대응",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "avoid",
@@ -430,19 +350,99 @@
    "name": "유한양행",
    "sector": "바이오",
    "light": "y",
-   "score": 51,
+   "score": 47,
    "tone": "신중",
    "conf": "중",
    "ai": "4/4",
-   "sum": "제약·바이오 일부 종목의 약세 흐름을 벗어나지 못하고 하락세로 거래를 마쳤다. 코스피 5,500선 탈환이라는 거대한 상승 랠리 속에서도 바이오 섹터는 상대적 약세를 기록했다. 외국인과 기관의 매수세가 반도체와 중공업으로 유입되면서 바이오주는 수급에서 소외되었다. 단기 차익실현 물량이 출회되며 주가가 압박을 받았다. 보수적인 관점에서의 접근이 요구된다.",
+   "sum": "유한양행은 직전 거래일 0.88% 하락한 7만 9,000원에 거래를 마쳤다. 유가증권시장의 제약 업종 약세 흐름 속에서 지수 상승에 동참하지 못했다. 코스피가 3% 이상 급등했음에도 제약·바이오 섹터는 전반적으로 부진했다. 자금이 반도체와 인프라 관련 주도로 쏠리면서 소외를 겪었다. 단기 모멘텀이 부족하므로 무리한 매수는 자제해야 한다.",
    "pts": [
-    "제약·바이오 업종 일부 약세 연동",
-    "주도 업종 랠리 속 상대적 소외"
+    "제약 업종 소외 및 주가 조정",
+    "강세장 속 상대적 박스권 하향 이탈"
    ],
-   "risk": "바이오 섹터 수급 모멘텀 약화",
-   "out": "관망",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
+   "risk": "바이오 섹터 전반의 수급 부진",
+   "out": "추세 회복 전까지 관망",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
+  },
+  {
+   "g": "avoid",
+   "code": "259960",
+   "name": "크래프톤",
+   "sector": "게임",
+   "light": "r",
+   "score": 40,
+   "tone": "부정",
+   "conf": "중",
+   "ai": "4/4",
+   "sum": "크래프톤은 직전 거래일 2.13% 하락한 19만 7,700원에 마감했다. 오락/문화 및 게임 관련 주식들이 지수 급등장에서 소외되며 약세를 기록했다. 코스피가 6거래일 연속 급등했으나 대형 게임주는 차익실현 매물과 수급 이탈을 겪었다. 투자심리가 위축되면서 하락 압력이 우세한 모습을 보였다. 리스크 관리에 무게를 두어야 한다.",
+   "pts": [
+    "오락/문화 업종 약세 및 게임주 부진",
+    "지수 급등장 속 대형주 소외 현상 심화"
+   ],
+   "risk": "게임 업종 전반의 투자심리 약화",
+   "out": "보수적 관점 유지 및 비중 축소 검토",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
+  },
+  {
+   "g": "avoid",
+   "code": "090430",
+   "name": "아모레퍼시픽",
+   "sector": "화장품",
+   "light": "y",
+   "score": 46,
+   "tone": "신중",
+   "conf": "중",
+   "ai": "4/4",
+   "sum": "아모레퍼시픽은 직전 거래일 0.91% 하락한 14만 1,600원에 거래를 마쳤다. 소비재 및 내수 관련 업종들이 지수 급등 랠리에서 소외되는 흐름을 보였다. 코스피 5,500선 회복 과정에서 외국인과 기관의 매수세가 반도체와 전력기기에 집중되었다. 화장품 업종 전반의 모멘텀이 약화되며 주가가 조정을 받았다. 단기 반등 여부가 불투명하다.",
+   "pts": [
+    "소비재 및 내수 업종 전반의 소외",
+    "주도주 쏠림에 따른 수급 이탈"
+   ],
+   "risk": "내수·소비재 섹터의 투자 매력도 저하",
+   "out": "추가 모멘텀 확인 전까지 관망",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
+  },
+  {
+   "g": "avoid",
+   "code": "033780",
+   "name": "KT&G",
+   "sector": "필수소비재",
+   "light": "y",
+   "score": 44,
+   "tone": "신중",
+   "conf": "중",
+   "ai": "4/4",
+   "sum": "KT&G는 직전 거래일 0.94% 하락한 16만 8,800원에 마감했다. 유가증권시장에서 음식료/담배 업종이 0.59% 하락하며 약세를 나타냈다. 코스피가 3% 넘게 급등하는 강세장 속에서 대표적인 방어주 성격의 종목들이 소외되었다. 위험선호 심리가 강화되면서 필수소비재로의 자금 유입이 제한되었다. 단기적으로 보수적 접근이 필요하다.",
+   "pts": [
+    "음식료/담배 업종 하락 마감",
+    "강세장 속 방어주 성격 종목 소외"
+   ],
+   "risk": "위험선호 심리 확산에 따른 방어주 매력 감소",
+   "out": "보수적 관점 유지",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
+  },
+  {
+   "g": "avoid",
+   "code": "011200",
+   "name": "HMM",
+   "sector": "해운",
+   "light": "r",
+   "score": 42,
+   "tone": "부정",
+   "conf": "중",
+   "ai": "4/4",
+   "sum": "HMM은 직전 거래일 0.64% 하락한 2만 3,150원에 거래를 마쳤다. 원/달러 환율이 1,321.3원으로 하락하고 장중 2년 2개월 만에 최저치를 기록하는 등 환율 환경이 불리하게 작용했다. 해운·물류 업종은 환율 하락과 지수 급등 랠리 속에서 상대적으로 소외되었다. 수급이 실적 개선 기대감이 큰 반도체와 인프라로 집중되었다. 하방 리스크에 유의해야 한다.",
+   "pts": [
+    "원/달러 환율 하락에 따른 실적 우려",
+    "주도 업종 쏠림에 따른 해운주 소외"
+   ],
+   "risk": "환율 하락 추세 및 업종 모멘텀 부재",
+   "out": "비중 축소 및 보수적 대응",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "avoid",
@@ -450,19 +450,19 @@
    "name": "삼성화재",
    "sector": "금융",
    "light": "y",
-   "score": 55,
+   "score": 49,
    "tone": "신중",
    "conf": "중",
    "ai": "4/4",
-   "sum": "금융주 전반의 강세 흐름에도 불구하고 보험 업종 일부 종목은 소폭 하락 마감했다. 지수 3%대 급등 랠리 속에서 일부 방어적 성격의 금융주로 매수세가 유입되지 못했다. 기관의 수급 공백과 단기 차익실현 매물이 출회되며 주가가 약세를 보였다. 시장의 관심이 성장 및 정책 수혜주로 집중된 영향이다. 적극적인 매수보다는 관망이 필요하다.",
+   "sum": "삼성화재는 직전 거래일 0.70% 하락한 56만 6,000원에 마감했다. 코스피가 5,500선을 돌파하는 강한 상승 흐름을 보였으나 금융·보험 업종 일부는 소폭 조정을 받았다. 시장 수급이 반도체, 전력기기, 건설 등 강한 모멘텀 주식으로 집중되면서 보험주가 소외되었다. 단기 차익실현 매물과 함께 상승 동력이 다소 약화된 상태다. 신중한 접근이 요구된다.",
    "pts": [
-    "일부 보험주 중심의 소폭 하락",
-    "성장·정책주 중심의 수급 쏠림"
+    "지수 급등 속 보험 업종 상대적 소외",
+    "단기 차익실현 매물 출회"
    ],
-   "risk": "금리 및 규제 환경 변동성",
-   "out": "중립 관망",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
+   "risk": "주도주로의 수급 집중으로 인한 상승 제한",
+   "out": "관망 및 신중한 보유",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "avoid",
@@ -470,39 +470,39 @@
    "name": "KT",
    "sector": "통신",
    "light": "y",
-   "score": 54,
+   "score": 48,
    "tone": "신중",
    "conf": "중",
    "ai": "4/4",
-   "sum": "통신주 전반의 약보합세 흐름에 따라 소폭 하락하며 장을 마쳤다. 코스피가 대폭 상승하는 와중에도 전통적 방어주인 통신 섹터는 소외되었다. 시장 자금이 반도체와 인프라 관련 고성장 주도주로 이동하면서 매수세가 유입되지 못했다. 단기 모멘텀이 부재하여 주가 정체 양상이 지속되었다. 적극적 대응보다는 보수적 시각이 유효하다.",
+   "sum": "KT는 직전 거래일 0.23% 하락한 4만 4,000원에 거래를 마쳤다. 코스피 대형주 대다수가 3% 넘게 급등했음에도 통신주 일부는 하락 마감하며 소외되었다. 지수 상승 랠리를 이끈 주도 업종과 달리 방어주 성격의 종목들은 매수세 유입이 저조했다. 단기적으로 변동성과 지루한 횡보 흐름이 이어질 수 있다. 무리한 추격매수는 피해야 한다.",
    "pts": [
-    "통신 업종 전반의 약보합세",
-    "지수 급등 랠리 속 방어주 소외"
+    "강세장 속 통신 업종 소외",
+    "상승 랠리 동참 제한"
    ],
-   "risk": "성장장세 속 통신 업종 모멘텀 부족",
-   "out": "관망",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
+   "risk": "성장 모멘텀 부족에 따른 정체",
+   "out": "보수적 관점 유지",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
   },
   {
    "g": "avoid",
-   "code": "032830",
-   "name": "삼성생명",
-   "sector": "금융",
+   "code": "097950",
+   "name": "CJ제일제당",
+   "sector": "필수소비재",
    "light": "y",
-   "score": 56,
+   "score": 50,
    "tone": "신중",
    "conf": "중",
    "ai": "4/4",
-   "sum": "지수 3%대 급등 마감에도 불구하고 보합세로 거래를 마쳐 상대적으로 소외되었다. 금융지주 계열의 여타 종목들이 상승한 것과 달리 생명보험 업종은 뚜렷한 모멘텀을 찾지 못했다. 외국인과 기관의 수급이 반도체와 방산 등 핵심 주도주로 집중되었다. 단기 차익실현 매물과 관망세가 겹치며 주가가 정체되었다. 보수적인 대응 관점이 필요하다.",
+   "sum": "CJ제일제당은 직전 거래일 0.05% 상승에 그치며 보합권에 가까운 흐름을 보였다. 유가증권시장의 음식료/담배 업종이 전반적으로 약세를 기록한 것과 맥을 같이 한다. 코스피가 5,500선을 돌파하며 강세를 보였으나 필수소비재 섹터는 상승 동력을 얻지 못했다. 수급이 실적 성장 기대가 큰 주도주로 몰리면서 소외되었다. 적극적인 매수는 자제하는 것이 좋다.",
    "pts": [
-    "지수 급등 속 보합 마감으로 상대적 소외",
-    "보험·금융 업종 내 선별적 흐름"
+    "음식료/담배 업종 약세 흐름 연동",
+    "지수 급등 랠리 속 상승 동력 부족"
    ],
-   "risk": "업종별 수급 이탈 및 모멘텀 정체",
-   "out": "관망 유지",
-   "src": "한국경제",
-   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEunWOQYrXc88_raWtu_zdkcLD3_zffQ-exPjB0QPBny6JT9SdZVdCWZNW0b-NaAEohWDXixyZVSI8PXWWRzEhaABb4GyFwh26oHmGuAlhBPLPBplFBHwWv3SEDqwOALZH38qf4"
+   "risk": "필수소비재 섹터 전반의 수급 정체",
+   "out": "관망 태세 유지",
+   "src": "연합뉴스",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzCvzgdgeu-AtNLXHFK7N1LVx1aVLMKqtjJnBQyiN-nI_I2juKSbLO3D01h0PTuJQxQs1HXMr1PSAQJJa8GQW6xiTatM03UvgqjyGMsEAy-t1YEXIRwInxbLekSl5cOdTc_YK9KA"
   }
  ],
  "watch": [
@@ -512,12 +512,12 @@
    "code": "035720",
    "name": "카카오",
    "sector": "인터넷·플랫폼",
-   "light": "y",
-   "score": 62,
+   "light": "g",
+   "score": 75,
    "tone": "중립",
    "conf": "중",
    "ai": "3/4",
-   "sum": "카카오는 오늘 시장 전반의 3%대 강세에 힘입어 완만한 상승세를 기록했다. 성장주 전반의 수급 개선 흐름에 일부 동참하는 모습을 보였다. 다만 주도 업종인 반도체나 전력기기에 비해 상승 폭은 상대적으로 제한적이었다. 인터넷 및 플랫폼 섹터에 대한 신중한 접근이 요구되는 국면이다. 지수 5,500선 탈환 속에서 키맞추기 장세의 성격을 띠었다.",
+   "sum": "NAVER는 직전 거래일 2.05% 상승한 16万 9,600원에 마감했다. 미국 기술주 혼조세에도 국내 증시의 강한 상승 흐름과 외국인 순매수에 힘입어 올랐다. 자본시장 대전환위원회 출범 등 정책적 기대감이 투자심리에 우호적으로 작용했다. 대형 인터넷 플랫폼 기업으로서 외국인과 기관의 수급이 유입됐다. 단기 급등에 따른 차익실현 압력에 주의해야 한다.",
    "pts": [
     "폭락장 낙폭 제한·카나나 2.5·카톡 5,000만 기반 에이전트",
     "AI 수익모델 미확인·목표가 하향 vs 매수 유지 혼재"
