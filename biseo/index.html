@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>레알 비서실</title>
+<meta name="description" content="레알님 전용 비서실 바로 열기">
+<meta name="theme-color" content="#5a3a26">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="레알 비서실">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:linear-gradient(160deg,#7b4a2d,#3b2518);color:#fbf3e6;font:16px/1.6 system-ui,-apple-system,"Noto Sans KR",sans-serif;text-align:center;padding:28px 20px calc(28px + env(safe-area-inset-bottom));word-break:keep-all}
+main{width:100%;max-width:420px}
+img{width:112px;height:112px;border-radius:28px;box-shadow:0 14px 40px -14px #000a}
+h1{margin:18px 0 4px;font-size:28px;font-weight:800;letter-spacing:-.02em}
+.sub{margin:0 0 24px;opacity:.85;font-size:15px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;padding:0 20px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.go{background:#fbf3e6;color:#3b2518}
+.inst{margin-top:12px;background:transparent;color:#fbf3e6;border:2px solid #fbf3e6aa}
+.how{margin-top:22px;text-align:left;background:#0003;border-radius:16px;padding:16px 18px;font-size:15px}
+.how b{display:block;margin-bottom:6px;font-size:14px;opacity:.85}
+.how ol{margin:0;padding-left:20px}.how li+li{margin-top:4px}
+small{display:block;margin-top:16px;opacity:.7;font-size:13px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-512.png" alt="">
+  <h1>레알 비서실</h1>
+  <p class="sub" id="sub">할 일·일꾼 결과·업무실을 한곳에서</p>
+  <a class="btn go" id="go" href="https://claude.ai/artifact/PojyysPxSpNbKQWKrNcDVs">비서실 열기 →</a>
+  <button class="btn inst" id="inst" type="button" hidden>📲 이 휴대폰에 앱으로 설치</button>
+  <div class="how" id="how">
+    <b>앱처럼 쓰려면 (한 번만)</b>
+    <ol id="steps">
+      <li>Chrome 오른쪽 위 <b style="display:inline">⋮</b> 누르기</li>
+      <li><b style="display:inline">앱 설치</b> 또는 <b style="display:inline">홈 화면에 추가</b> 누르기</li>
+      <li>홈 화면에 생긴 <b style="display:inline">레알 비서실</b> 아이콘으로 열기</li>
+    </ol>
+  </div>
+  <small>claude.ai 로그인이 되어 있어야 열려요</small>
+</main>
+<script>
+(function(){
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
+  var standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  var go=document.getElementById('go'), inst=document.getElementById('inst'), how=document.getElementById('how');
+  var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  if(ios){ document.getElementById('steps').innerHTML='<li>Safari 아래 <b style="display:inline">공유(□↑)</b> 누르기</li><li><b style="display:inline">홈 화면에 추가</b> 누르기</li><li>홈 화면의 <b style="display:inline">레알 비서실</b> 아이콘으로 열기</li>'; }
+  if(standalone){
+    how.hidden=true; document.getElementById('sub').textContent='비서실을 여는 중…';
+    setTimeout(function(){ location.href=go.href; },400);
+    return;
+  }
+  var deferred=null;
+  addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; inst.hidden=false; });
+  inst.addEventListener('click',function(){ if(!deferred) return; deferred.prompt(); deferred.userChoice.then(function(r){ if(r.outcome==='accepted'){ inst.textContent='설치됐어요 · 홈 화면 아이콘으로 여세요'; inst.disabled=true; } deferred=null; }); });
+  addEventListener('appinstalled',function(){ inst.hidden=false; inst.textContent='설치됐어요 · 홈 화면 아이콘으로 여세요'; inst.disabled=true; how.hidden=true; });
+})();
+</script>
+</body>
+</html>
