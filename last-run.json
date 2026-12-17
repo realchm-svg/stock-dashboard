@@ -1,20 +1,20 @@
 {
- "ranAt": "2026-12-16T17:56:59.190Z",
- "session": "close",
+ "ranAt": "2026-12-17T03:12:28.343Z",
+ "session": "open",
  "panel": "Gemini · gemini-3.1-pro-preview-customtools",
  "status": "updated",
  "reason": "",
  "exitCode": 0,
  "log": [
   "[data] 시세 62종목, 매크로 2건",
-  "[gemini] grounded 사용 모델: gemini-2.5-flash (9065자)",
+  "[gemini] grounded 사용 모델: gemini-2.5-flash (6972자)",
   "[panel] Claude: 열쇠 없음 — 건너뜀",
   "[panel] ChatGPT: 열쇠 없음 — 건너뜀",
-  "[gemini] json 사용 모델: gemini-2.5-flash (15185자)",
-  "[panel] Gemini ← gemini-3.1-pro-preview-customtools (1003자, 26초)",
+  "[panel] Gemini ← gemini-3.1-pro-preview-customtools (847자, 24초)",
   "[panel] 실제로 답한 AI: 1곳 (Gemini)",
+  "[gemini] json 사용 모델: gemini-2.5-flash (19954자)",
   "[panel] 화면에 쓰는 칸: Gemini 생성 칸(역할만 표기)",
   "[검증] {\"brief\":true,\"scenarios\":true,\"monitor\":true,\"aiRows\":false,\"stocks\":20}",
-  "content.json 갱신 완료: 2026-12-17 (close) / stocks=20"
+  "content.json 갱신 완료: 2026-12-17 (open) / stocks=20"
  ]
 }
